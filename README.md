@@ -1,5 +1,6 @@
 # OBS Shaders
-Shaders that can be used with the [obs-shaderfilter](https://github.com/exeldro/obs-shaderfilter) plugin
+Shaders that can be used with the [obs-shaderfilter](https://github.com/exeldro/obs-shaderfilter) plugin.
+
 Most of these are made for personal use so they might not work the way you expect them to
 
 ## RoundedCorners
