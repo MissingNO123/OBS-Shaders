@@ -5,46 +5,6 @@ uniform float transition_time = 0.5;
 uniform bool convert_linear = true;
 uniform float2 uv_size = float2(2560, 1440);
 
-// position (deprecated)
-// uniform string label_position<
-//     string label = "Position:";
-//     string widget_type = "info";
-// > = "center position in uv space";
-// uniform float center_x_percent<
-//     string label = "center x percent";
-//     string widget_type = "slider";
-//     float minimum = 0;
-//     float maximum = 100;
-//     float step = 0.1;
-// > = 50;
-// uniform float center_y_percent<
-//     string label = "center y percent";
-//     string widget_type = "slider";
-//     float minimum = 0;
-//     float maximum = 100;
-//     float step = 0.1;
-// > = 50;
-
-// shrink amount (deprecated)
-// uniform string label_shrink<
-//     string label = "Shrink:";
-//     string widget_type = "info";
-// > = "shrink amount";
-// uniform float shrink_amount<
-//     string label = "shrink amount";
-//     string widget_type = "slider";
-//     float minimum = 0;
-//     float maximum = 10.0;
-//     float step = 0.001;
-// > = 1.0;
-// uniform float power<
-//     string label = "power ramp";
-//     string widget_type = "slider";
-//     float minimum = 0.01;
-//     float maximum = 10.0;
-//     float step = 0.001;
-// > = 1.0;
-
 uniform bool grow< 
     string label = "grow instead of shrink";
     string widget_type = "checkbox";
@@ -106,19 +66,6 @@ uniform float bezier_y2<
     float maximum = 1.0;
     float step = 0.001;
 > = 1.0;
-
-
-/*
-float4 mainImage(VertData v_in) : TARGET
-{
-	float4 a_val = image_a.Sample(textureSampler, v_in.uv);
-	float4 b_val = image_b.Sample(textureSampler, v_in.uv);
-	float4 rgba = lerp(a_val, b_val, transition_time);
-	if (convert_linear)
-		rgba.rgb = srgb_nonlinear_to_linear(rgba.rgb);
-	return rgba;
-}
-*/
 
 float cubic_bezier(float t, float x1, float y1, float x2, float y2)
 {
